@@ -18,5 +18,6 @@ Questions
 15. CSR format for sparse matrix storing.
 16. Richardson iteration. Optimal parameter and its derivation in the case of symmetric positive definite matrix.
 17. Chebyshev polynomials and why they are important in NLA algorithms.
-18. Krylov subspace. Idea of main Krylov methods: CG, MINRES, GMRES, bicgstab. Differences between these methods and when to apply them.
+18. Krylov subspace. Idea of GMRES. When to apply.
 19. Idea of preconditioning of linear systems. Examples of preconditioners.
+20. Idea of rSVD.
