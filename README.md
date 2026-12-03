@@ -16,6 +16,6 @@ This repository contains lectures and supplementary materials for Numerical line
 | 4 |[Lecture 7. QR decomposition and the Schur decomposition](./lectures/lecture-7/lecture-7.ipynb) <br> [Lecture 8. Symmetric eigenvalue problem and SVD](./lectures/lecture-8/lecture-8.ipynb) | [Midterm exam demo](./midterm_demo.pdf)|
 | 5 |[Lecture 9. Sparse linear algebra](./lectures/lecture-9/lecture-9.ipynb)  <br>  [Lecture 10. Sparse direct solvers](./lectures/lecture-10/lecture-10.ipynb)| |
 | 6 |[Lecture 11. Iterative methods](./lectures/lecture-11/lecture-11.ipynb)| |
-| 7 || [Exam topics](./NLA2026_exam_topics.pdf)|
+| 7 || [Exam topics](./NLA2026_exam_topics.pdf) <br> [Theormin](./theormin.md)|
 
 
